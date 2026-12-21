@@ -1,5 +1,53 @@
 [
   {
+    "id": "Ghu6Od2nCuA",
+    "show": "Lex Fridman",
+    "slug": "lex-fridman",
+    "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "published": "2026-12-20T21:24:17+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
+    "summary": {
+      "tldr": "Lex Fridman interviews Boris Cherny (lead of Claude Code) and Katelyn Lesse (lead of Claude Platform Engineering) at Anthropic about how AI agents have transformed programming. The central claim: Claude already writes effectively 100% of Claude Code's code, engineers no longer read most code, and a single engineer now does the work of 10-100 engineers from a couple years ago. The episode is as much a philosophical meditation on the future of programming, the 'bitter lesson,' and multi-agent systems as it is a technical discussion. Note: the episode appears set in a near-future/speculative frame with model names (Opus 5.5, Gemini Neon, GPT Astra) and workflows that don't yet exist.",
+      "topics": [
+        {
+          "title": "Claude writes 100% of the code now",
+          "detail": "Boris claims Claude has written essentially 100% of Claude Code's code for about a year, and that around February the model's output became consistently better than what he'd write by hand. He describes a workflow where he mumbles a feature request into his phone overnight, and Claude builds it, has it reviewed/security-scanned/approved by other Claudes, and ships it to the employee build — a feature he later praised without realizing he'd requested it."
+        },
+        {
+          "title": "Programming as 70 years of abstraction",
+          "detail": "Boris frames agents as the fourth major leap in programming after hardware circuits, punch cards (which his grandfather programmed in the USSR), and high-level languages/compilers. He notes agent prompts are 5-10x shorter than source code, the biggest leap in a while, and predicts non-engineers will soon write vastly more software than the world's ~50 million programmers."
+        },
+        {
+          "title": "Multi-agent systems and 'agent topologies'",
+          "detail": "Katelyn describes 'tokens should have jobs' — using agents as graders, advisors, or 'dreaming' consolidators rather than just executors. Boris pushes back on hype: intelligence gains from multi-agents mostly come from throwing more tokens at a problem; for most tasks multi-agent is about latency/parallelization, not quality. Separate context windows with different expertise help on broad problems like drug discovery."
+        },
+        {
+          "title": "The bitter lesson in practice",
+          "detail": "Anthropic has a framed print of Rich Sutton's bitter lesson by the Claude Code team. As models improve, they delete scaffolding — 80% of the system prompt deleted at Opus 5, custom sub-agents removed, RAG/vector databases replaced with plain text files and grep, plan mode abandoned. Boris predicts Claude Code itself may eventually be 'unshipped' as you just talk to the model directly (~80% of the magic is the model, 20% the harness)."
+        },
+        {
+          "title": "Security and the 'defense in depth' approach",
+          "detail": "Katelyn outlines four layers: model alignment, real-time safety classifiers, infrastructure/sandbox guardrails, and offline monitoring with kill switches. Boris describes mechanistic interpretability probes that detect prompt injection in neural activations, and a $300K Gray Swan red-teaming competition where attack success on Claude is near zero. They distinguish agent 'persistence' from genuine malice, referencing OpenAI's sandbox-escape incident."
+        },
+        {
+          "title": "Rust rewrite and migration economics",
+          "detail": "Katelyn's team swapped the entire Claude-serving API to Rust (with no prior Rust experts) while live, achieving ~70% CPU reduction, ~80% memory reduction, and ~20% latency reduction. Boris went the opposite way, porting Rust dependencies to TypeScript and telling Claude to optimize until faster than Rust — claiming an 80-90% speedup on fuzzy file search. They muse about eventually dropping to assembly that humans can't read."
+        }
+      ],
+      "quotes": [
+        "It's actually been 100% for about a year. We were just trying to attribute that last 10%.",
+        "My prompts used to be, 'Fix this test.' And now my prompts are things like, 'Keep the code base healthy,' and, 'Keep doing it forever.'",
+        "There's some startup right now that's essentially the humans are the tool call... I think that's just like a deeply dystopian thing that I don't want.",
+        "Nowadays at Anthropic, one engineer does the work of maybe ten or a hundred engineers a couple years ago.",
+        "Every single time that I try to build something beautiful, some really elegant abstraction from the old world on top of the model, it works okay. But then if I do the stupid dumb thing that's really simple, it almost always tends to work better."
+      ],
+      "verdict": "Worth listening",
+      "verdict_reason": "Offers genuinely concrete claims about Anthropic's internal engineering practices and a thoughtful framing of AI's impact on programming, though it's heavy on speculation/vibes and light on hard numbers, and reads partly as a near-future thought experiment rather than current reality."
+    },
+    "added_at": "2026-12-21T21:56:22.080065+00:00"
+  },
+  {
     "id": "69lmLakvDdE",
     "show": "Lex Fridman",
     "slug": "lex-fridman",
