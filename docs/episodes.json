@@ -1,5 +1,53 @@
 [
   {
+    "id": "NljjYWP_4g0",
+    "show": "Lex Fridman",
+    "slug": "lex-fridman",
+    "title": "AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+    "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+    "published": "2026-12-31T23:18:28+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/NljjYWP_4g0/hqdefault.jpg",
+    "summary": {
+      "tldr": "Cryptographer Bruce Schneier discusses how AI is accelerating the attacker-defender dynamic in security and cryptography. His core argument: AI compresses timelines so much that patching may fail as a paradigm, forcing a shift toward writing more secure software and self-healing systems. He's short-term pessimistic but long-term optimistic, arguing defense has inherent structural advantages in cryptography that attackers can't easily overcome.",
+      "topics": [
+        {
+          "title": "Patching as a failing paradigm",
+          "detail": "Schneier argues the old cadence—ship mediocre code, find bugs, patch—breaks when hackers can reverse-engineer exploits from patches in minutes instead of weeks. Microsoft's Patch Tuesday went from fixing 50-100 vulnerabilities monthly to ~1,500 in November and ~1,200 in October 2025, reflecting AI-driven discovery. He predicts we'll learn whether vulnerabilities are 'sparse or plentiful' within a year or two."
+        },
+        {
+          "title": "Cryptography's defender advantage",
+          "detail": "He distinguishes 'math' from 'muddle': symmetric algorithms like AES rely on scrambling (muddle) and are far more resilient than public-key systems (RSA, elliptic curves) that rely on pure math. Adding 10 bits to a 128-bit key slows encryption 8% but increases attack cost 1,000x. He's 'always been suspicious' of elliptic curves; P-256 is on the edge, and recent AI-assisted attacks exist but aren't yet practical due to large constant terms."
+        },
+        {
+          "title": "The NSA, NOBUS and vulnerability hoarding",
+          "detail": "Schneier explains the Vulnerability Equities Process and the NSA's 'NOBUS' (nobody but us) doctrine, which he calls 'largely bullshit.' The 2017 Shadow Brokers leak revealed that of 8 NSA-held vulnerabilities, 4 were independently discovered/patched before the leak—including EternalBlue, which later powered WannaCry and NotPetya. He comes down firmly on the defense side and calls Snowden a future-remembered hero."
+        },
+        {
+          "title": "Harvest now, decrypt later & quantum",
+          "detail": "Governments collect encrypted data today (e.g., the NSA's Utah Data Center) to decrypt later as cryptanalysis improves—a real threat for long-lived secrets like spy identities (kept secret 80+ years). Post-quantum lattice-based standards are new and under-studied; Schneier expects many to fall and recommends bigger key-size jumps (quadruple or 8x rather than double) to stay ahead."
+        },
+        {
+          "title": "Super-empowered humans, not rogue AI",
+          "detail": "Schneier is not a doomer—he sees the real risk as people using AI to amplify power ('10 angry people' doing city-scale damage via bioweapons), even floating it as an explanation for the Fermi paradox. He frames AI as the first time humans can do 'cognition outside our bodies at scale,' comparing it to the Industrial Revolution's externalization of calories."
+        },
+        {
+          "title": "Hacking social systems",
+          "detail": "From his book work, he applies security thinking to tax codes (loopholes = vulnerabilities, accountants = hackers), citing the carried-interest loophole and double-Dutch-Irish-sandwich. A UK researcher is feeding tax codes into the Lean proof system to find loopholes. He worries AI will find economic-system exploits at scale that are far harder to patch than software because lobbies defend them."
+        }
+      ],
+      "quotes": [
+        "There's very little proof in cryptography… What we say is, 'I can't break it, and all those other smart people over there can't break it either.'",
+        "Anthropic versus the Russian intelligence service, totally not a fair fight. There is just no way a commercial company without military-grade security is gonna keep that information secure.",
+        "Cryptography is a mix of math and muddle… Very often, it's the muddle that keeps you secure.",
+        "I'm short-term pessimistic, long-term optimistic. I think the defense has a huge advantage here, but the interim is gonna be an absolute mess.",
+        "It's not AI doing things. It's that people with AI doing things."
+      ],
+      "verdict": "Worth listening",
+      "verdict_reason": "Schneier offers a clear-eyed, non-hype framework (speed/scale/scope/sophistication) and concrete claims about where AI does and doesn't threaten cryptography, valuable for anyone tracking security, AI risk, or crypto markets—though the back half drifts into broader societal speculation."
+    },
+    "added_at": "2027-01-01T21:08:38.266367+00:00"
+  },
+  {
     "id": "Ghu6Od2nCuA",
     "show": "Lex Fridman",
     "slug": "lex-fridman",
